@@ -1,0 +1,8 @@
+resources:
+  jobs:
+    hello_world:
+      name: ${bundle.name}-${bundle.target}-hello-world
+      tasks:
+        - task_key: hello_world
+          spark_python_task:
+            python_file: ${workspace.file_path}/src/notebooks/hello.py
